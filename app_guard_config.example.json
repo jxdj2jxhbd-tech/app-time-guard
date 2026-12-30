@@ -1,0 +1,20 @@
+{
+  "whitelist": {
+    "chrome.exe": 60,
+    "msedge.exe": 45,
+    "steam.exe": 30,
+    "douyin.exe": 30
+  },
+  "display_names": {
+    "chrome.exe": "Chrome 浏览器",
+    "msedge.exe": "Edge 浏览器",
+    "steam.exe": "Steam",
+    "douyin.exe": "抖音"
+  },
+  "reminder_interval_seconds": 120,
+  "max_reminders_per_day": 3,
+  "lock_after_timeouts": 3,
+  "lock_check_interval_seconds": 2,
+  "unlock_code": "CHANGE-ME-2026",
+  "popup_auto_close_seconds": 15
+}

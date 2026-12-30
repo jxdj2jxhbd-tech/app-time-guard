@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+.venv/
+
+# 个人配置与当日使用数据（含私人确认码），不提交到仓库
+app_guard_config.json
+app_guard_data.json
+*.json.tmp
